@@ -1,0 +1,34 @@
+
+
+
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    width: 220px;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #fff;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.main-content {
+    margin-left: 220px;
+}
+
+@media (max-width: 992px) {
+    .main-content {
+        margin-left: 0;
+    }
+    .sidebar {
+        transform: translateX(-100%);
+        transition: all 0.3s;
+    }
+    .sidebar.active {
+        transform: translateX(0);
+    }
+}
